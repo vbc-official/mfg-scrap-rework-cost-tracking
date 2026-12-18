@@ -1,0 +1,17 @@
+{
+  "name": "mfg-scrap-rework-cost-tracking",
+  "displayName": "Kiểm soát tỷ lệ phế phẩm, tái chế (Rework) và hạch toán chi phí lỗi",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mfg-scrap-rework-cost-tracking",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm soát tỷ lệ phế phẩm, tái chế (Rework) và hạch toán chi phí lỗi - quy trình khoanh vùng, phân loại hàng hỏng (Scrap) và hàng sửa chữa tái chế (Rework) | AI Skill Sản xuất & ISO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mfg-scrap-rework-cost-tracking cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mfg-scrap-rework-cost-tracking"
+  ]
+}
